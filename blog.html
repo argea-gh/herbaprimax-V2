@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog Kesehatan — Herbaprima</title>
+  <meta name="description" content="Blog Herbaprima: tips sehat alami, pola hidup herbal, dan manfaat tanaman obat.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="sticky-top shadow-sm bg-white" id="mainHeader">
+    <nav class="navbar navbar-expand-lg navbar-light container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://cdn.jsdelivr.net/gh/argea-gh/temp-assets/herbaprima-logo.png" alt="Herbaprima" class="brand-logo me-2">
+        <div>
+          <div class="brand-name">Herbaprima</div>
+          <small class="text-muted brand-tag">Herbal Modern & Premium</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu5">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu5">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-outline-secondary position-relative" id="cartBtn5" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+              <i class="fa fa-shopping-cart"></i>
+              <span id="cartCount5" class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button id="themeToggle5" class="btn btn-light" title="Toggle dark mode"><i class="fa fa-moon"></i></button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <h1 class="h3 mb-3">Blog & Tips Sehat</h1>
+    <div class="row g-4">
+      <article class="col-md-6" data-aos="fade-up">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" class="card-img-top" alt="tips sehat">
+          <div class="card-body">
+            <h5>Tips Hidup Sehat dengan Herbal</h5>
+            <p class="small text-muted">Pelajari cara mengintegrasikan herbal dalam rutinitas harian Anda untuk kualitas hidup yang lebih baik.</p>
+            <a href="#" class="stretched-link">Baca selengkapnya</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1484981138541-3d074aa97716?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" class="card-img-top" alt="pola hidup">
+          <div class="card-body">
+            <h5>Pola Hidup Herbal untuk Keluarga</h5>
+            <p class="small text-muted">Panduan sederhana untuk memulai gaya hidup herbal yang cocok untuk semua anggota keluarga.</p>
+            <a href="#" class="stretched-link">Baca selengkapnya</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Keranjang Saya</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="mb-3"></div>
+      <div class="mt-auto">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <strong>Total:</strong>
+          <strong id="cartTotal">Rp 0</strong>
+        </div>
+        <div class="d-grid gap-2">
+          <button id="resetCart" class="btn btn-outline-danger">Reset Keranjang</button>
+          <button id="checkoutWA" class="btn btn-success">Checkout via WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" id="floatingWA" class="floating-wa" target="_blank" title="Chat via WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button id="scrollTopBtn" class="btn btn-success scroll-top" title="Kembali ke atas"><i class="fa fa-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Mock API -->
+  <script src="assets/js/mock-api.js"></script>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>AOS.init({ duration: 800, once: true });</script>
+</body>
+</html>

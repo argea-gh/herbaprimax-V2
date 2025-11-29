@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produk — Herbaprima</title>
+  <meta name="description" content="Daftar produk Herbaprima: madu, suplemen herbal, essential oil, dan ramuan tradisional.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- header (re-use same nav as index) -->
+  <header class="sticky-top shadow-sm bg-white" id="mainHeader">
+    <nav class="navbar navbar-expand-lg navbar-light container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://cdn.jsdelivr.net/gh/argea-gh/temp-assets/herbaprima-logo.png" alt="Herbaprima" class="brand-logo me-2">
+        <div>
+          <div class="brand-name">Herbaprima</div>
+          <small class="text-muted brand-tag">Herbal Modern & Premium</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu2">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu2">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-outline-secondary position-relative" id="cartBtn2" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+              <i class="fa fa-shopping-cart"></i>
+              <span id="cartCount2" class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button id="themeToggle2" class="btn btn-light" title="Toggle dark mode"><i class="fa fa-moon"></i></button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+    <div class="d-flex justify-content-between align-items-center mb-4" data-aos="fade-down">
+      <div>
+        <h1 class="h3 mb-0">Produk Kami</h1>
+        <small class="text-muted">Temukan produk herbal premium pilihan</small>
+      </div>
+      <div class="d-flex gap-2 align-items-center">
+        <select id="filterCategory" class="form-select form-select-sm">
+          <option value="">Semua Kategori</option>
+          <option value="madu">Madu Premium</option>
+          <option value="suplemen">Suplemen Herbal</option>
+          <option value="essential">Minyak & Essential Oil</option>
+          <option value="tradisional">Ramuan Tradisional</option>
+        </select>
+        <input id="searchInput" type="search" class="form-control form-control-sm" placeholder="Cari produk..." style="width:220px">
+      </div>
+    </div>
+
+    <div id="productsGrid" class="row g-4" data-aos="fade-up">
+      <!-- Produk akan di-render oleh JS -->
+    </div>
+
+    <nav class="mt-5" aria-label="Pagination">
+      <ul class="pagination justify-content-center" id="pagination">
+        <!-- page links -->
+      </ul>
+    </nav>
+  </main>
+
+  <!-- offcanvas cart reuse (same id as index) -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Keranjang Saya</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="mb-3">
+        <!-- items -->
+      </div>
+      <div class="mt-auto">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <strong>Total:</strong>
+          <strong id="cartTotal">Rp 0</strong>
+        </div>
+        <div class="d-grid gap-2">
+          <button id="resetCart" class="btn btn-outline-danger">Reset Keranjang</button>
+          <button id="checkoutWA" class="btn btn-success">Checkout via WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WA and scroll top (reuse style) -->
+  <a href="#" id="floatingWA" class="floating-wa" target="_blank" title="Chat via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <button id="scrollTopBtn" class="btn btn-success scroll-top" title="Kembali ke atas"><i class="fa fa-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Mock API -->
+  <script src="assets/js/mock-api.js"></script>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>
