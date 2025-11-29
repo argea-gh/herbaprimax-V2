@@ -363,7 +363,7 @@ function renderProductDetail(){
   qs('#buyWaBtn').addEventListener('click', (e)=> {
     const qnty = parseInt(qtyInput.value || 1);
     const message = `Halo Herbaprima, saya ingin memesan:%0A- ${prod.name} Qty: ${qnty}%0ATotal: ${encodeURIComponent(formatRp(prod.price * qnty))}%0ANama:%0AAlamat:%0ANo HP:`;
-    const waLink = `https://wa.me/6281234567890?text=${message}`;
+    const waLink = `https://wa.me/6282241900467?text=${message}`;
     e.currentTarget.href = waLink;
   });
 }
@@ -384,11 +384,11 @@ function initFloatingWA(){
       msgLines.push('Alamat:');
       msgLines.push('No HP:');
       const txt = encodeURIComponent(msgLines.join('\n'));
-      const wa = `https://wa.me/6281234567890?text=${txt}`;
+      const wa = `https://wa.me/6282241900467?text=${txt}`;
       window.open(wa, '_blank');
     } else {
       const txt = encodeURIComponent('Halo Herbaprima, saya ingin bertanya mengenai produk & pemesanan.');
-      window.open(`https://wa.me/6281234567890?text=${txt}`, '_blank');
+      window.open(`https://wa.me/6282241900467?text=${txt}`, '_blank');
     }
   });
 }
@@ -409,7 +409,7 @@ function initCartCheckout(){
       lines.push('Alamat:');
       lines.push('No HP:');
       const txt = encodeURIComponent(lines.join('\n'));
-      window.open(`https://wa.me/6281234567890?text=${txt}`, '_blank');
+      window.open(`https://wa.me/6282241900467?text=${txt}`, '_blank');
     });
   });
   qsa('#resetCart').forEach(b => b && b.addEventListener('click', ()=> {
